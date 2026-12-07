@@ -4,6 +4,10 @@ bilibili-skip-ads ,let us skip bilibili's ads。哔哩哔哩的视频中的广�
 ## 最小化
 极致精简为一段js脚本。
 
+## 已通过8000弹幕的 冒烟测试
+
+[![使用案例截图](https://github.com/mr-zhanghao-f/bilibili-skip-ads/blob/main/image%20(1).webp?raw=true "tm")](https://github.com/mr-zhanghao-f/bilibili-skip-ads/releases)
+
 ## 分布式、免审查
 有提交到区块链版本，人人可用，无法下架。
 
