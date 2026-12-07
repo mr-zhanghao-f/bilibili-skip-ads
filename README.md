@@ -4,7 +4,22 @@ bilibili-skip-ads ,let us skip bilibili's ads。哔哩哔哩的视频中的广�
 ## 最小化
 极致精简为一段js脚本。
 
-## 已通过8000弹幕的 冒烟测试
+# js脚本（主体文件）
+> bilibili-skip-ads.js
+
+把这个JS里面的代码,直接复制,导入到篡改猴这样的浏览器插件，就能使用。
+
+https://github.com/mr-zhanghao-f/bilibili-skip-ads/blob/main/bilibili-skip-ads.js
+
+### 最新的构建产出
+
+https://github.com/mr-zhanghao-f/bilibili-skip-ads/releases/tag/v1.1.0
+
+https://github.com/mr-zhanghao-f/bilibili-skip-ads/releases/download/v1.1.0/bilibili-skip-ads.js
+
+
+### 使用截图
+已通过8000弹幕的 冒烟测试
 
 [![使用案例截图](https://github.com/mr-zhanghao-f/bilibili-skip-ads/blob/main/image%20(1).webp?raw=true "tm")](https://github.com/mr-zhanghao-f/bilibili-skip-ads/releases)
 
